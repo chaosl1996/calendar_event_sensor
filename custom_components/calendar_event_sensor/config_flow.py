@@ -17,7 +17,6 @@ from .const import (
 class CalendarEventSensorConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
     """处理日历事件传感器的配置流程。"""
     VERSION = 1
-    CONNECTION_CLASS = config_entries.CONN_CLASS_LOCAL_POLL
 
     async def async_step_user(self, user_input=None):
         """处理初始配置步骤。"""
