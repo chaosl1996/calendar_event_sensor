@@ -1,7 +1,7 @@
 {
   "domain": "calendar_event_sensor",
   "name": "Calendar Event Sensor",
-  "version": "0.1.1",
+  "version": "3.3",
   "documentation": "https://example.com/docs",
   "requirements": [],
   "dependencies": [
